@@ -1,4 +1,4 @@
-# Full-Stack Web Developer
+# Ashikur Rahaman Ahad
 
 I am a **Full-Stack Developer** focused on building web applications with the **MERN stack** and **Next.js**. I'm passionate about understanding how backend systems, APIs, and databases work under the hood and building functional, practical software.
 
